@@ -44,9 +44,10 @@ h3 { font-weight: 700; line-height: 1.4; font-size: 1.1rem; letter-spacing: -.01
 .button:hover { background: #eef5f1; border-color: var(--accent); }
 .button.primary:hover { background: var(--accent); border-color: var(--accent); }
 .identity-card { background: var(--navy); color: #fff; padding: 28px; border-radius: 12px; border-top: 3px solid var(--gold); box-shadow: 0 13px 32px rgba(25,54,75,.12); }
-.identity-intro { display: flex; align-items: center; gap: 13px; padding-bottom: 20px; border-bottom: 1px solid #496373; }
-.profile-photo { width: 56px; height: 56px; flex-shrink: 0; object-fit: cover; border-radius: 50%; border: 2px solid #a5bebc; }
-.identity-intro strong { font-size: .96rem; }
+.identity-intro { display: flex; align-items: center; gap: 18px; padding-bottom: 20px; border-bottom: 1px solid #496373; }
+.profile-photo { width: 128px; height: 144px; flex-shrink: 0; object-fit: cover; object-position: center 28%; border-radius: 10px; border: 2px solid #a5bebc; background: #e7ece9; }
+.identity-intro > div { min-width: 0; }
+.identity-intro strong { font-size: 1rem; line-height: 1.35; }
 .identity-intro p { margin: 2px 0 0; font-size: .85rem; color: #d3e0e4; }
 .identity-card h2 { font-family: var(--sans); color: #fff; font-weight: 650; font-size: 1rem; letter-spacing: -.015em; margin: 21px 0 5px; }
 .highlight-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; color: #fff; text-decoration: none; border-bottom: 1px solid #496373; }
@@ -198,3 +199,5 @@ nav a[aria-current="location"] { color: var(--accent); text-decoration: underlin
   .topic-filters button { min-height: 41px; }
   .publication-filters input, .publication-filters select { font-size: 16px; }
 }
+
+@media(max-width: 520px) { .profile-photo { width: 108px; height: 122px; } .identity-intro { gap: 14px; } }
