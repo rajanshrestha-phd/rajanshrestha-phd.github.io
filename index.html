@@ -26,6 +26,21 @@
     .presentation-group .pub-list { margin-top: 14px; }
     .presentation-group h4 { margin: 5px 0; font-size: 1.09rem; line-height: 1.5; font-weight: 700; color: var(--navy); }
     @media (max-width: 600px) { .membership-grid { grid-template-columns: 1fr; } }
+    .membership-grid .membership-card { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 20px; display: grid; align-content: start; gap: 6px; }
+    .membership-card .society-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 104px; border: 1px solid var(--line); border-radius: 7px; padding: 15px; background: #fff; margin-bottom: 10px; }
+    .membership-card .society-logo.dark { background: #19364b; border-color: #19364b; }
+    .society-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .recognition-mark { background: #fff; padding: 9px; }
+    .recognition-mark img { width: 100%; height: 100%; object-fit: contain; }
+    .research-photo { margin: 20px 0 0; border: 1px solid var(--line); background: #fff; border-radius: 10px; overflow: hidden; }
+    .research-photo a.photo-link { display: block; background: #f3f6f5; }
+    .research-photo img { display: block; width: 100%; max-height: 330px; object-fit: contain; }
+    .research-photo figcaption { padding: 12px 16px; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+    .conference-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin: 22px 0 30px; }
+    .conference-photos .research-photo { margin: 0; }
+    .conference-photos .research-photo img { aspect-ratio: 16/9; height: auto; object-fit: contain; background: #e9eeed; }
+    .photo-link:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+    @media (max-width: 600px) { .conference-photos { grid-template-columns: 1fr; } .membership-grid { row-gap: 12px; } }
   </style>
 
   <script type="application/ld+json">
@@ -356,6 +371,10 @@
             </div>
           </div>
         </div>
+        <figure class="research-photo">
+          <a class="photo-link" href="https://nedsnepal.org.np/2024/12/26/cobin-pa/" target="_blank" rel="noopener"><img src="https://nedsnepal.org.np/wp-content/uploads/2024/12/Cobin-PA.jpg" alt="COBIN-PA project image published by Nepal Development Society" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.style.display='none'"></a>
+          <figcaption>COBIN-PA project in Nepal · <a class="text-link" href="https://nedsnepal.org.np/2024/12/26/cobin-pa/" target="_blank" rel="noopener">Image source: Nepal Development Society</a></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -363,7 +382,7 @@
       <div class="container">
         <h2 class="recognition-section-title">Recognition &amp; professional memberships</h2>
         <div class="recognition-card">
-          <div class="recognition-mark" aria-hidden="true">ISBNPA</div>
+          <div class="recognition-mark"><img src="https://isbnpa.org/wp-content/uploads/2026/03/ISBNPA_logo-color-1024x332-1.png" alt="ISBNPA logo" loading="lazy" decoding="async" onerror="this.replaceWith(document.createTextNode('ISBNPA'))"></div>
           <div>
             <div class="recognition-heading">
               <div>
@@ -388,12 +407,14 @@
         <div class="membership-group">
           <h3>Professional memberships</h3>
           <div class="membership-grid">
-            <article class="card">
+            <article class="card membership-card">
+              <a class="society-logo" href="https://isbnpa.org/" target="_blank" rel="noopener" aria-label="ISBNPA official website"><img src="https://isbnpa.org/wp-content/uploads/2026/03/ISBNPA_logo-color-1024x332-1.png" alt="ISBNPA official logo" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.style.display='none'"></a>
               <h3>ISBNPA</h3>
               <p>International Society of Behavioral Nutrition and Physical Activity</p>
               <p class="pub-role">Member</p>
             </article>
-            <article class="card">
+            <article class="card membership-card">
+              <a class="society-logo dark" href="https://ispah.org/" target="_blank" rel="noopener" aria-label="ISPAH official website"><img src="https://ispah.org/wp-content/uploads/2021/01/ISPAH-Logo-3-white-300x533-1.png" alt="ISPAH official logo" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.style.display='none'"></a>
               <h3>ISPAH</h3>
               <p>International Society for Physical Activity and Health</p>
               <p class="pub-role">Member</p>
@@ -424,6 +445,16 @@
     <section id="presentations" class="section alt">
       <div class="container">
         <h2>Selected conference presentations</h2>
+        <div class="conference-photos" aria-label="Conference imagery from organisers">
+          <figure class="research-photo">
+            <a class="photo-link" href="https://2025.isbnpa.org/" target="_blank" rel="noopener"><img src="https://2025.isbnpa.org/wp-content/uploads/2024/12/ISBNPA-website-photos-1.png" alt="Conference imagery from the ISBNPA 2025 Auckland meeting website" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.style.display='none'"></a>
+            <figcaption><strong>ISBNPA 2025 · Auckland</strong> — <a class="text-link" href="https://2025.isbnpa.org/" target="_blank" rel="noopener">Organiser’s conference imagery</a></figcaption>
+          </figure>
+          <figure class="research-photo">
+            <a class="photo-link" href="https://ispah.org/congress-history/paris-2024/" target="_blank" rel="noopener"><img src="https://ispah.org/wp-content/uploads/2025/02/20241028_100312-1440x1080.webp" alt="Event photograph from the ISPAH Paris 2024 congress gallery" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.style.display='none'"></a>
+            <figcaption><strong>ISPAH 2024 · Paris</strong> — <a class="text-link" href="https://ispah.org/congress-history/paris-2024/" target="_blank" rel="noopener">Organiser’s congress photo</a></figcaption>
+          </figure>
+        </div>
         <div class="presentation-group">
           <h3>Oral presentations</h3>
           <div class="pub-list">
