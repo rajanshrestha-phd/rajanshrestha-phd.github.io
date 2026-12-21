@@ -9,7 +9,7 @@
   <meta name="author" content="Rajan Shrestha">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://rajanshrestha-phd.github.io/">
-  <link rel="stylesheet" href="styles.css?v=20261221-academic">
+  <link rel="stylesheet" href="styles.css?v=20261221-interactive">
 
   <meta property="og:title" content="Rajan Shrestha, PhD | Physical Activity Epidemiology">
   <meta property="og:description" content="Physical activity epidemiology, accelerometry, 24-hour movement behaviours, surveillance and community-based interventions in low- and middle-income countries, with Nepal as a key research setting.">
@@ -75,7 +75,8 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#top"><span>Rajan Shrestha, PhD</span></a>
-      <nav aria-label="Primary navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#publications">Publications</a>
         <a href="#research">Research</a>
@@ -157,9 +158,31 @@
     <section id="publications" class="section publications-section">
       <div class="container">
         <h2>Selected publications</h2>
-
-        <div class="pub-list">
-          <article class="publication">
+        <div class="publication-controls" id="publication-controls" hidden>
+          <div class="publication-filters">
+            <label class="filter-search" for="pub-search">Search publications
+              <input id="pub-search" type="search" placeholder="Title, journal or keyword" autocomplete="off">
+            </label>
+            <label for="pub-year-filter">Year
+              <select id="pub-year-filter"><option value="">All years</option><option value="2026">2026</option><option value="2025">2025</option></select>
+            </label>
+            <label for="pub-type-filter">Type
+              <select id="pub-type-filter"><option value="">All types</option><option value="original">Original research</option><option value="trial">Randomised trial</option><option value="review">Systematic review</option><option value="protocol">Study protocol</option><option value="editorial">Editorial</option><option value="dissertation">Dissertation</option></select>
+            </label>
+          </div>
+          <div class="topic-filters" role="group" aria-label="Filter by research topic">
+            <button type="button" data-filter-topic="" aria-pressed="true">All topics</button>
+            <button type="button" data-filter-topic="measurement" aria-pressed="false">Measurement &amp; surveillance</button>
+            <button type="button" data-filter-topic="determinants" aria-pressed="false">Determinants</button>
+            <button type="button" data-filter-topic="movement" aria-pressed="false">Movement behaviours</button>
+            <button type="button" data-filter-topic="interventions" aria-pressed="false">Interventions</button>
+            <button type="button" data-filter-topic="global" aria-pressed="false">Global health &amp; LMICs</button>
+          </div>
+          <div class="filter-summary"><p id="pub-status" role="status" aria-live="polite"></p><button type="button" id="pub-reset" class="reset-button">Clear filters</button></div>
+        </div>
+        <p id="pub-empty" class="empty-publications" hidden>No publications match these filters. Try a different keyword or clear the filters.</p>
+        <div class="pub-list" id="publication-list">
+          <article class="publication" data-type="original" data-topics="measurement determinants movement global">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">BMC Public Health</span>
@@ -168,7 +191,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="original" data-topics="measurement movement">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">Journal of Physical Activity and Health</span>
@@ -177,7 +200,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="trial" data-topics="measurement movement interventions">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">International Journal of Behavioral Nutrition and Physical Activity</span>
@@ -186,7 +209,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="review" data-topics="interventions global">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">British Journal of Sports Medicine</span>
@@ -195,7 +218,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="editorial" data-topics="global">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">Journal of Nepal Health Research Council</span>
@@ -204,7 +227,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="dissertation" data-topics="measurement determinants movement interventions global">
             <div class="pub-year">2026</div>
             <div>
               <span class="journal-tag">Aarhus University · Dissertation</span>
@@ -213,7 +236,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="original" data-topics="interventions">
             <div class="pub-year">2025</div>
             <div>
               <span class="journal-tag">Archives of Public Health</span>
@@ -222,7 +245,7 @@
             </div>
           </article>
 
-          <article class="publication">
+          <article class="publication" data-type="protocol" data-topics="measurement interventions">
             <div class="pub-year">2025</div>
             <div>
               <span class="journal-tag">Trials</span>
@@ -249,26 +272,32 @@
           <article class="card">
             <h3>Physical activity epidemiology</h3>
             <p>Population-level patterns of physical activity and their behavioural, psychosocial and environmental determinants.</p>
+            <a href="#publications" data-related-topic="determinants" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <h3>Accelerometry &amp; wearables</h3>
             <p>Device-based assessment of movement using wrist-worn accelerometers, including data processing, measurement validity and reliability.</p>
+            <a href="#publications" data-related-topic="measurement" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <h3>24-hour movement behaviours</h3>
             <p>Examining physical activity, sedentary behaviour and sleep together to better understand daily movement patterns and health.</p>
+            <a href="#publications" data-related-topic="movement" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <h3>Physical activity surveillance</h3>
             <p>Comparing device-based and self-reported measures, and examining how measurement choices affect population-level estimates.</p>
+            <a href="#publications" data-related-topic="measurement" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <h3>Intervention science</h3>
             <p>Co-designing, implementing and evaluating community-based physical activity interventions, including delivery through Nepal's Female Community Health Volunteer system.</p>
+            <a href="#publications" data-related-topic="interventions" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <h3>Global health &amp; NCD prevention</h3>
             <p>Generating context-specific evidence to support physical activity promotion and scalable NCD prevention in low- and middle-income countries, drawing on research in Nepal.</p>
+            <a href="#publications" data-related-topic="global" class="related-publications">Related publications <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </div>
@@ -379,9 +408,94 @@
 
   <footer>
     <div class="container footer-wrap">
-      <p>© 2026 Rajan Shrestha, PhD</p>
+      <p>© 2026 Rajan Shrestha, PhD</p><a class="back-top" href="#top">Back to top ↑</a>
       <p>Physical Activity Epidemiology · Accelerometry · Movement Behaviours · Interventions</p>
     </div>
   </footer>
+<script>
+(() => {
+  "use strict";
+  const controls = document.getElementById("publication-controls");
+  const search = document.getElementById("pub-search");
+  const year = document.getElementById("pub-year-filter");
+  const type = document.getElementById("pub-type-filter");
+  const publications = [...document.querySelectorAll("#publication-list .publication")];
+  const topicButtons = [...document.querySelectorAll("[data-filter-topic]")];
+  const status = document.getElementById("pub-status");
+  const empty = document.getElementById("pub-empty");
+  let topic = "";
+  const normalise = text => text.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").trim();
+  const topicKeywords = { measurement: "measurement surveillance accelerometry accelerometer wearables device-based", determinants: "determinants environment psychosocial", movement: "movement behaviours sedentary physical activity", interventions: "interventions promotion community implementation", global: "global health LMIC low middle income countries" };
+  const records = publications.map(el => ({
+    el, year: el.querySelector(".pub-year").textContent.trim(),
+    type: el.dataset.type, topics: el.dataset.topics.split(" "),
+    words: normalise(el.textContent + " " + el.dataset.topics.split(" ").map(key => topicKeywords[key]).join(" ") + " " + el.querySelector("h3 a").href)
+  }));
+  function render() {
+    const query = normalise(search.value).split(/\s+/).filter(Boolean);
+    let visible = 0;
+    records.forEach(record => {
+      const match = (!year.value || record.year === year.value) &&
+        (!type.value || record.type === type.value) &&
+        (!topic || record.topics.includes(topic)) &&
+        query.every(word => record.words.includes(word));
+      record.el.hidden = !match;
+      if (match) visible++;
+    });
+    topicButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.filterTopic === topic)));
+    empty.hidden = visible > 0;
+    status.textContent = "Showing " + visible + " of " + records.length + " selected publications";
+  }
+  function reset() {
+    search.value = ""; year.value = ""; type.value = ""; topic = "";
+  }
+  search.addEventListener("input", render);
+  year.addEventListener("change", render);
+  type.addEventListener("change", render);
+  topicButtons.forEach(button => button.addEventListener("click", () => { topic = button.dataset.filterTopic; render(); }));
+  document.getElementById("pub-reset").addEventListener("click", () => { reset(); render(); });
+  document.querySelectorAll("[data-related-topic]").forEach(link => link.addEventListener("click", () => {
+    reset(); topic = link.dataset.relatedTopic; render();
+  }));
+  render();
+  controls.hidden = false;
+  document.querySelectorAll(".related-publications").forEach(link => link.classList.add("is-enhanced"));
+
+  const header = document.querySelector(".site-header");
+  const menu = document.querySelector(".menu-toggle");
+  const nav = document.getElementById("main-nav");
+  const links = [...nav.querySelectorAll("a[href^='#']")];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1))).filter(Boolean);
+  function closeMenu() { header.classList.remove("menu-open"); menu.setAttribute("aria-expanded", "false"); }
+  menu.hidden = false;
+  header.classList.add("has-menu");
+  menu.addEventListener("click", () => {
+    const open = header.classList.toggle("menu-open");
+    menu.setAttribute("aria-expanded", String(open));
+  });
+  nav.addEventListener("click", event => { if (event.target.closest("a")) closeMenu(); });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && header.classList.contains("menu-open")) { closeMenu(); menu.focus(); }
+  });
+  let pending = false;
+  function activeSection() {
+    pending = false;
+    let current = "";
+    const offset = header.getBoundingClientRect().height + 35;
+    for (const section of sections) if (section.getBoundingClientRect().top <= offset) current = section.id;
+    if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 12) current = "profiles";
+    links.forEach(link => {
+      if (link.hash === "#" + current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  function schedule() {
+    if (!pending) { pending = true; window.requestAnimationFrame(activeSection); }
+  }
+  window.addEventListener("scroll", schedule, { passive: true });
+  window.addEventListener("resize", schedule);
+  activeSection();
+})();
+</script>
 </body>
 </html>
