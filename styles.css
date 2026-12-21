@@ -201,3 +201,53 @@ nav a[aria-current="location"] { color: var(--accent); text-decoration: underlin
 }
 
 @media(max-width: 520px) { .profile-photo { width: 108px; height: 122px; } .identity-intro { gap: 14px; } }
+
+
+    .membership-group { margin-top: 30px; }
+    .membership-group > h3, .presentation-group > h3 { color: var(--navy); font-size: 1.2rem; }
+    .membership-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 28px; margin-top: 17px; }
+    .membership-grid .card .pub-role { margin-top: 8px; }
+    .presentation-group { margin-top: 32px; }
+    .presentation-group .pub-list { margin-top: 14px; }
+    .presentation-group h4 { margin: 5px 0; font-size: 1.09rem; line-height: 1.5; font-weight: 700; color: var(--navy); }
+    @media (max-width: 600px) { .membership-grid { grid-template-columns: 1fr; } }
+    .membership-grid .membership-card { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 20px; display: grid; align-content: start; gap: 6px; }
+    .membership-card .society-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 104px; border: 1px solid var(--line); border-radius: 7px; padding: 15px; background: #fff; margin-bottom: 10px; }
+    .membership-card .society-logo.dark { background: #19364b; border-color: #19364b; }
+    .society-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .recognition-mark { background: #fff; padding: 9px; }
+    .recognition-mark img { width: 100%; height: 100%; object-fit: contain; }
+    .research-photo { margin: 20px 0 0; border: 1px solid var(--line); background: #fff; border-radius: 10px; overflow: hidden; }
+    .research-photo a.photo-link { display: block; background: #f3f6f5; }
+    .research-photo img { display: block; width: 100%; max-height: 330px; object-fit: contain; }
+    .research-photo figcaption { padding: 12px 16px; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+    .conference-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin: 22px 0 30px; }
+    .conference-photos .research-photo { margin: 0; }
+    .conference-photos .research-photo img { aspect-ratio: 16/9; height: auto; object-fit: contain; background: #e9eeed; }
+    .photo-link:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+    @media (max-width: 600px) { .conference-photos { grid-template-columns: 1fr; } .membership-grid { row-gap: 12px; } }
+  
+/* Multi-page academic site */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
+.page-hero { background: #eef3f1; padding: 42px 0 36px; border-bottom: 1px solid var(--line); }
+.page-hero h1 { font-size: clamp(2.4rem,5vw,3.9rem); margin: 0 0 10px; }
+.page-hero p { margin: 0; max-width: 750px; color: var(--muted); font-size: 1.05rem; }
+.home-explore { padding: 35px 0 40px; }
+.explore-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 18px; }
+.explore-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid var(--line); background: white; padding: 18px 22px; border-radius: 10px; text-decoration: none; color: var(--navy); }
+.explore-card:hover { border-color: var(--accent); background: #f4f8f5; }
+.explore-card h3 { margin: 0 0 5px; font-size: 1.15rem; }
+.explore-card p { margin: 0; font-size: .9rem; color: var(--muted); }
+.explore-card > span { color: var(--accent); font-size: 1.25rem; }
+#profiles { padding: 28px 0 35px; }
+#profiles .profile-links { margin-top: 14px; }
+.related-publications { display: inline-block; font-size: .84rem; font-weight: 650; text-decoration: none; margin-top: 11px; }
+.membership-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
+.aspa-wordmark { font: 700 1.9rem var(--sans); color: var(--navy); letter-spacing: .07em; text-decoration: none; }
+.conference-photos { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+.conference-photos .research-photo img { height: clamp(180px,28vw,300px); width: 100%; aspect-ratio: auto; object-fit: contain; background: #e5eaea; }
+#recognition { padding-top: 44px; }
+@media(max-width: 820px) { .membership-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .page-hero { padding: 31px 0 25px; } }
+@media(max-width: 600px) { .explore-grid, .conference-photos, .membership-grid { grid-template-columns: 1fr; } .conference-photos .research-photo img { height: 245px; } .explore-card { padding: 16px; } }
