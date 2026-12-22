@@ -9,7 +9,7 @@
   <meta name="author" content="Rajan Shrestha">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://rajanshrestha-phd.github.io/publications.html">
-  <link rel="stylesheet" href="styles.css?v=20261221-multipage">
+  <link rel="stylesheet" href="styles.css?v=20261222-journal">
 
   <meta property="og:title" content="Publications | Rajan Shrestha, PhD">
   <meta property="og:description" content="Selected peer-reviewed publications by Rajan Shrestha, PhD, with filters for year, research topic and publication type.">
@@ -22,13 +22,14 @@
   
 </head>
 
-<body>
+<body class="publications">
+<a class="skip" href="#top">Skip to content</a>
 <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html"><span>Rajan Shrestha, PhD</span></a>
+      <a class="brand" href="./"><span>Rajan Shrestha</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
       <nav id="main-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
+        <a href="./">Home</a>
         <a href="research.html">Research</a>
         <a href="publications.html" aria-current="page">Publications</a>
         <a href="presentations.html">Presentations</a>
@@ -37,13 +38,13 @@
     </div>
   </header>
 <main id="top">
-<section class="page-hero"><div class="container"><h1>Publications</h1><p>Research outputs on physical activity, movement behaviours and public health.</p></div></section><section id="publications" class="section publications-section">
+<section id="publications" class="section publications-section">
       <div class="container">
-        <h2>Selected publications</h2>
+        <div class="page-title"><h1>Selected publications</h1><a class="out" href="https://scholar.google.com/citations?hl=en&amp;user=8LPVl_kAAAAJ" target="_blank" rel="noopener">All publications on Google Scholar<span aria-hidden="true"> ↗</span></a></div>
         <div class="publication-controls" id="publication-controls" hidden>
           <div class="publication-filters">
             <label class="filter-search" for="pub-search">Search publications
-              <input id="pub-search" type="search" placeholder="Title, journal or keyword" autocomplete="off">
+              <input id="pub-search" type="search" placeholder="Title, journal, blog or keyword" autocomplete="off">
             </label>
             <label for="pub-year-filter">Year
               <select id="pub-year-filter"><option value="">All years</option><option value="2026">2026</option><option value="2025">2025</option></select>
@@ -64,6 +65,15 @@
         </div>
         <p id="pub-empty" class="empty-publications" hidden>No publications match these filters. Try a different keyword or clear the filters.</p>
         <div class="pub-list" id="publication-list">
+          <article class="publication choice" id="bjsm" data-type="review" data-topics="interventions global">
+            <div class="pub-year">2026</div>
+            <div>
+              <span class="journal-tag">British Journal of Sports Medicine</span> <span class="choice-label">Editor’s Choice</span>
+              <h3><a href="https://doi.org/10.1136/bjsports-2025-110035" target="_blank" rel="noopener">Effectiveness of physical activity promotion interventions in low-income and middle-income countries: a systematic review and meta-analysis</a></h3>
+              <p class="pub-role">First author · Systematic review and meta-analysis · 2026, 60(4), 286–299</p>
+              <div class="companion"><span>BJSM blog · 6 April 2026</span><a class="out" href="https://blogs.bmj.com/bjsm/2026/04/06/do-physical-activity-programmes-really-work-in-low-and-middle-income-countries/" target="_blank" rel="noopener">Do Physical Activity Programmes Really Work in Low- and Middle-Income Countries?<span aria-hidden="true"> ↗</span></a></div>
+            </div>
+          </article>
           <article class="publication" data-type="original" data-topics="measurement determinants movement global">
             <div class="pub-year">2026</div>
             <div>
@@ -91,14 +101,7 @@
             </div>
           </article>
 
-          <article class="publication" data-type="review" data-topics="interventions global">
-            <div class="pub-year">2026</div>
-            <div>
-              <span class="journal-tag">British Journal of Sports Medicine</span>
-              <h3><a href="https://doi.org/10.1136/bjsports-2025-110035" target="_blank" rel="noopener">Effectiveness of physical activity promotion interventions in low-income and middle-income countries: a systematic review and meta-analysis</a></h3>
-              <p class="pub-role">First author · Systematic review and meta-analysis</p>
-            </div>
-          </article>
+          
 
           <article class="publication" data-type="editorial" data-topics="global">
             <div class="pub-year">2026</div>
@@ -139,21 +142,15 @@
 
         </div>
 
-        <p class="more-link">
-          <a class="button" href="https://scholar.google.com/citations?hl=en&user=8LPVl_kAAAAJ" target="_blank" rel="noopener">
-            View full publication record
-          </a>
-        </p>
+        
       </div>
     </section>
 </main>
-<footer>
-    <div class="container footer-wrap">
-      <p>© 2026 Rajan Shrestha, PhD</p><a class="back-top" href="#top">Back to top ↑</a>
-      <p>Physical Activity Epidemiology · Accelerometry · Movement Behaviours · Interventions</p>
-    </div>
-  </footer>
-<script src="navigation.js" defer></script>
+<footer><div class="container footer-wrap">
+    <p>© 2026 Rajan Shrestha, PhD</p>
+    <div class="footer-links"><a class="out" href="https://orcid.org/0000-0002-0703-4655" target="_blank" rel="noopener">ORCID<span aria-hidden="true"> ↗</span></a><a class="out" href="https://scholar.google.com/citations?hl=en&amp;user=8LPVl_kAAAAJ" target="_blank" rel="noopener">Google Scholar<span aria-hidden="true"> ↗</span></a><a href="#top">Back to top ↑</a></div>
+  </div></footer>
+<script src="navigation.js?v=20261222" defer></script>
 <script>(()=>{"use strict";
   const controls = document.getElementById("publication-controls");
   const search = document.getElementById("pub-search");
@@ -164,7 +161,7 @@
   const status = document.getElementById("pub-status");
   const empty = document.getElementById("pub-empty");
   let topic = "";
-  const normalise = text => text.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").trim();
+  const normalise = text => text.toLowerCase().replace(/[’']/g,"").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").trim();
   const topicKeywords = { measurement: "measurement surveillance accelerometry accelerometer wearables device-based", determinants: "determinants environment psychosocial", movement: "movement behaviours sedentary physical activity", interventions: "interventions promotion community implementation", global: "global health LMIC low middle income countries" };
   const records = publications.map(el => ({
     el, year: el.querySelector(".pub-year").textContent.trim(),
@@ -194,14 +191,12 @@
   type.addEventListener("change", render);
   topicButtons.forEach(button => button.addEventListener("click", () => { topic = button.dataset.filterTopic; render(); }));
   document.getElementById("pub-reset").addEventListener("click", () => { reset(); render(); });
-  document.querySelectorAll("[data-related-topic]").forEach(link => link.addEventListener("click", () => {
-    reset(); topic = link.dataset.relatedTopic; render();
-  }));
+
   const initialTopic = new URLSearchParams(location.search).get("topic");
   if (topicButtons.some(button => button.dataset.filterTopic === initialTopic)) topic = initialTopic;
   render();
   controls.hidden = false;
-  document.querySelectorAll(".related-publications").forEach(link => link.classList.add("is-enhanced"));
+
 
 
 })();</script>
